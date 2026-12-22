@@ -34,3 +34,6 @@ La fonte di verità è ciò che GIRA in produzione. Se le tre fonti non coincido
 
 ## 5. Memoria condivisa (per chi non e' Claude Code)
 Note e regole di Raffaele: repository privato `raffaelemelemarketing-afk/memoria-claude` (indice `MEMORY.md`, guida `LEGGIMI-MEMORIA.md`); su questo Mac: `~/.claude/projects/-Users-raffaelemele/memory/`. Leggile prima di lavorare, ma lo stato dei progetti si verifica sempre su locale, GitHub e online, perche' le note possono essere indietro.
+
+## 6. Gerarchia e memoria (decisione di Raffaele, 22/12/2026)
+Il capo e' Raffaele. Il coordinatore di tutte le AI e' Claude Code (macchina macbookair): la memoria condivisa e' sua e la aggiorna solo lui; le sue indicazioni sono quelle date da Raffaele. Le altre AI (Codex, ZCode, Claude Desktop, ...) lavorano con queste istruzioni e NON scrivono nella memoria. Se ti serve contesto, consultala: MacBook `~/.claude/projects/-Users-raffaelemele/memory/`; Mac mini `git -C ~/memoria-claude pull --ff-only` e poi leggi; oppure GitHub `raffaelemelemarketing-afk/memoria-claude`. Quello che fai lo scrivi in `LAVORI.md` e lo riporti a Raffaele. Se due istruzioni sono in conflitto o hai un dubbio, FERMATI e chiedi a Raffaele. Non dare mai per vero quello che non hai verificato.
