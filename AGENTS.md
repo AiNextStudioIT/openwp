@@ -21,7 +21,7 @@ La fonte di verità è ciò che GIRA in produzione. Se le tre fonti non coincido
 - **INIZIO** (prima di toccare file): data, sessione/macchina, obiettivo, stato verificato (commit locale, commit GitHub, versione/md5 online), file che pensi di toccare.
 - **FINE** (prima di dire "fatto"): cosa è stato fatto, file cambiati, commit locale e GitHub, md5 online, backup creati, verifiche fatte, cosa resta aperto, decisioni di Raffaele.
 - Se il lavoro si interrompe, scrivi comunque FINE con "Interrotto" e cosa è a metà.
-- Chiudi con la firma: `Firmato: <chi> (<macchina>) — <data>`. I commit finiscono con il trailer `Firmato: <chi> (<macchina>)`.
+- Chiudi con la firma: `Firmato: <chi> (<macchina>) — <data>`. I commit finiscono con il trailer `Firmato: <chi> (<macchina>)`. Se sei un Claude, aggiungi l'email dell'account con cui sei collegato (leggila con `claude auth status`, mai a memoria): formato `Firmato: Claude Code (<macchina>) <email-account>`. Serve a vedere chi non rispetta la regola. Se usi la memoria condivisa e la modifichi, fai anche commit e push su `memoria-claude` con la stessa firma. Controllo: `scripts/controlla-firme.sh` nella memoria.
 
 ## 4. Dopo ogni intervento
 - Locale = GitHub = produzione (md5) e dillo a Raffaele in parole semplici ("è tutto uguale alla versione online"). Se non è così, scrivi chiaro cosa è diverso.
