@@ -1,0 +1,33 @@
+# REGOLA DI SINCRONIZZAZIONE — leggere PRIMA di toccare questo progetto (valida per qualsiasi AI o persona)
+
+Progetto: openwp
+
+Raffaele non gestisce branch e merge: li gestisce chi lavora. Per lui deve essere sempre tutto uguale all'ultima versione che funziona. Mai file vecchi sopra file nuovi.
+
+## 1. Prima di lavorare: verifica lo stato VERO, in questo ordine
+1. **Locale:** `git log`, `git status`, questa cartella, `LAVORI.md` e `PROGETTO.md` (se esistono).
+2. **GitHub:** `git fetch` e confronta con `origin` (ultimo commit, quanti avanti e indietro). Se GitHub è più avanti, aggiorna la copia locale PRIMA di modificare.
+3. **Online / produzione:** file e versioni che girano davvero (md5 e data; per i plugin wordpress.org anche `svn log`).
+4. **Solo alla fine** ProjectHub e la memoria, come riscontro. ProjectHub e le note NON sono affidabili: spesso non sono aggiornati. Se non coincidono con le tre fonti sopra, vale la fonte e si segnala che ProjectHub è indietro.
+La fonte di verità è ciò che GIRA in produzione. Se le tre fonti non coincidono, dillo a Raffaele prima di procedere.
+
+## 2. Mai sovrascrivere dati nuovi con dati vecchi
+- Prima di caricare online: scarica il file online, confrontalo (md5) con quello che stai per caricare, fai il backup sul server, carica solo le differenze volute, e non sovrascrivere se nel frattempo è cambiato.
+- Mai caricare o spingere su GitHub da cartelle vecchie, copie `.bak`, branch di backup o cartelle temporanee.
+- Mai ripristinare backup, database o migrazioni vecchie senza leggere le regole di prodotto del progetto: potrebbero annullare cose già decise.
+- Patch minime (Edit), mai riscrivere file interi. Mai `sed` su file in produzione. Niente deploy in produzione senza il via esplicito di Raffaele.
+
+## 3. Registro dei lavori: file `LAVORI.md` (in cima la voce più recente)
+- **INIZIO** (prima di toccare file): data, sessione/macchina, obiettivo, stato verificato (commit locale, commit GitHub, versione/md5 online), file che pensi di toccare.
+- **FINE** (prima di dire "fatto"): cosa è stato fatto, file cambiati, commit locale e GitHub, md5 online, backup creati, verifiche fatte, cosa resta aperto, decisioni di Raffaele.
+- Se il lavoro si interrompe, scrivi comunque FINE con "Interrotto" e cosa è a metà.
+- Chiudi con la firma: `Firmato: <chi> (<macchina>) — <data>`. I commit finiscono con il trailer `Firmato: <chi> (<macchina>)`.
+
+## 4. Dopo ogni intervento
+- Locale = GitHub = produzione (md5) e dillo a Raffaele in parole semplici ("è tutto uguale alla versione online"). Se non è così, scrivi chiaro cosa è diverso.
+- Commit solo dei file toccati (mai `git add -A` alla cieca): non committare dati sensibili (chiavi, liste clienti, `.env`), copie `.bak`, `.DS_Store`.
+- Aggiorna ProjectHub con una riga (suffisso della macchina): il dettaglio resta in `LAVORI.md`.
+- File di regole e di lavoro (`AGENTS.md`, `CLAUDE.md`, `LAVORI.md`) NON vanno caricati online sul sito.
+
+## Specifico di questo progetto
+- Documento di progetto da leggere per primo: `PROGETTO.md`.
