@@ -31,3 +31,6 @@ La fonte di verità è ciò che GIRA in produzione. Se le tre fonti non coincido
 
 ## Specifico di questo progetto
 - Documento di progetto da leggere per primo: `PROGETTO.md`.
+
+## 5. Memoria condivisa (per chi non e' Claude Code)
+Note e regole di Raffaele: repository privato `raffaelemelemarketing-afk/memoria-claude` (indice `MEMORY.md`, guida `LEGGIMI-MEMORIA.md`); su questo Mac: `~/.claude/projects/-Users-raffaelemele/memory/`. Leggile prima di lavorare, ma lo stato dei progetti si verifica sempre su locale, GitHub e online, perche' le note possono essere indietro.
